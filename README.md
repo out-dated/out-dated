@@ -44,8 +44,8 @@ No Electron, no Tauri, no telemetry — just fast software that still runs on th
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[Lite-Music](https://github.com/out-dated/Lite-Music)** | Tiny, fast music player for macOS — YouTube Music via InnerTube + libmpv, liquid-glass UI, downloads, DSP and a home feed built from your listening. No Electron, no Tauri, ~15 MB. | `C` `Rust` `libmpv` |
-| **[lol-filter](https://github.com/out-dated/lol-filter)** | Fabric mod that hides log spam from mods you choose — in `latest.log`, `debug.log` and the console, live. | `Java` `Gradle` |
+| **[Lite&#8209;Music](https://github.com/out-dated/Lite-Music)** | Tiny, fast music player for macOS — YouTube Music via InnerTube + libmpv, liquid-glass UI, downloads, DSP and a home feed built from your listening. No Electron, no Tauri, ~15 MB. | `C` `Rust` `libmpv` |
+| **[lol&#8209;filter](https://github.com/out-dated/lol-filter)** | Fabric mod that hides log spam from mods you choose — in `latest.log`, `debug.log` and the console, live. | `Java` `Gradle` |
 
 <br/>
 
@@ -80,8 +80,8 @@ No Electron, no Tauri, no telemetry — just fast software that still runs on th
 
 <a href="https://github.com/out-dated">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=out-dated&show_icons=true&hide_border=true&bg_color=0a0c0f&title_color=ff9d3c&icon_color=7dffb2&text_color=c9d1d9&include_all_commits=true&count_private=true&rank_icon=github&border_radius=14" />
-    <img src="https://github-readme-stats.vercel.app/api?username=out-dated&show_icons=true&hide_border=true&bg_color=ffffff&title_color=d97a16&icon_color=1f9d55&text_color=333333&include_all_commits=true&count_private=true&rank_icon=github&border_radius=14" width="48%" alt="GitHub stats"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=out-dated&show_icons=true&hide_border=true&bg_color=0a0c0f&title_color=ff9d3c&icon_color=7dffb2&text_color=c9d1d9&rank_icon=github&border_radius=14" />
+    <img src="https://github-readme-stats.vercel.app/api?username=out-dated&show_icons=true&hide_border=true&bg_color=ffffff&title_color=d97a16&icon_color=1f9d55&text_color=333333&rank_icon=github&border_radius=14" width="48%" alt="GitHub stats"/>
   </picture>
 </a>
 <a href="https://github.com/out-dated?tab=repositories">

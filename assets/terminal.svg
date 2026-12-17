@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 322" width="1000" height="322" role="img" aria-label="Terminal — whoami, projects, mission">
+  <defs>
+    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1116"/>
+      <stop offset="1" stop-color="#090b0e"/>
+    </linearGradient>
+    <linearGradient id="titlebar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#171c23"/>
+      <stop offset="1" stop-color="#11151a"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff9d3c" stop-opacity="0.65"/>
+      <stop offset="0.5" stop-color="#7dffb2" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ff9d3c" stop-opacity="0.65"/>
+    </linearGradient>
+    <clipPath id="winClip">
+      <rect x="1" y="1" width="998" height="320" rx="16"/>
+    </clipPath>
+    <style>
+      .prompt { fill: #7dffb2; font-weight: 700; }
+      .cmd { fill: #e6edf3; }
+      .out { fill: #c9d1d9; }
+      .hi { fill: #ffb454; font-weight: 700; }
+      .dim { fill: #6e7681; }
+      .cursor { opacity: 0; animation: blink 1.05s steps(1) infinite 5.7s; }
+      .led { animation: pulse 1.6s ease-in-out infinite; }
+      text { font-family: ui-monospace, 'SF Mono', Menlo, 'Courier New', monospace; font-size: 16px; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#winClip)">
+    <rect x="1" y="1" width="998" height="320" fill="url(#win)"/>
+    <!-- title bar -->
+    <rect x="1" y="1" width="998" height="38" fill="url(#titlebar)"/>
+    <rect x="1" y="39" width="998" height="1" fill="#ffffff" fill-opacity="0.08"/>
+    <circle cx="26" cy="20" r="6.5" fill="#ff5f57"/>
+    <circle cx="48" cy="20" r="6.5" fill="#febc2e"/>
+    <circle cx="70" cy="20" r="6.5" fill="#28c840"/>
+    <text x="500" y="25" text-anchor="middle" font-size="13" fill="#8b949e">outdated@mac — zsh — 100×24</text>
+    <circle cx="966" cy="20" r="4" fill="#7dffb2" class="led"/>
+    <!-- top gradient edge -->
+    <rect x="1" y="1" width="998" height="2" fill="url(#edge)"/>
+
+    <!-- line 0: whoami -->
+    <clipPath id="c0"><rect x="26" y="52" width="0" height="26"><animate attributeName="width" values="0;258" dur="0.75s" begin="0.35s" fill="freeze"/></rect></clipPath>
+    <g clip-path="url(#c0)">
+      <text x="28" y="73"><tspan class="prompt">outdated@mac ~ %</tspan><tspan class="cmd"> whoami</tspan></text>
+    </g>
+
+    <!-- line 1: output -->
+    <clipPath id="c1"><rect x="26" y="80" width="0" height="26"><animate attributeName="width" values="0;600" dur="0.95s" begin="1.2s" fill="freeze"/></rect></clipPath>
+    <g clip-path="url(#c1)">
+      <text x="28" y="101" class="out"><tspan class="hi">OutDated Dev</tspan><tspan> — I build alternatives for outdated macOS systems.</tspan></text>
+    </g>
+
+    <!-- line 3: ls -->
+    <clipPath id="c3"><rect x="26" y="148" width="0" height="26"><animate attributeName="width" values="0;320" dur="0.65s" begin="2.65s" fill="freeze"/></rect></clipPath>
+    <g clip-path="url(#c3)">
+      <text x="28" y="169"><tspan class="prompt">outdated@mac ~ %</tspan><tspan class="cmd"> ls ~/projects</tspan></text>
+    </g>
+
+    <!-- line 4: listing -->
+    <clipPath id="c4"><rect x="26" y="176" width="0" height="26"><animate attributeName="width" values="0;285" dur="0.4s" begin="3.35s" fill="freeze"/></rect></clipPath>
+    <g clip-path="url(#c4)">
+      <text x="28" y="197"><tspan class="hi">Lite-Music/</tspan><tspan class="dim">      </tspan><tspan class="hi">lol-filter/</tspan></text>
+    </g>
+
+    <!-- line 6: mission -->
+    <clipPath id="c6"><rect x="26" y="216" width="0" height="26"><animate attributeName="width" values="0;330" dur="0.65s" begin="3.9s" fill="freeze"/></rect></clipPath>
+    <g clip-path="url(#c6)">
+      <text x="28" y="237"><tspan class="prompt">outdated@mac ~ %</tspan><tspan class="cmd"> cat mission.txt</tspan></text>
+    </g>
+
+    <!-- line 7: mission output -->
+    <clipPath id="c7"><rect x="26" y="244" width="0" height="26"><animate attributeName="width" values="0;340" dur="0.55s" begin="4.65s" fill="freeze"/></rect></clipPath>
+    <g clip-path="url(#c7)">
+      <text x="28" y="265" class="out">Make old Macs feel new again.</text>
+    </g>
+
+    <!-- line 8: final prompt + blinking cursor -->
+    <clipPath id="c8"><rect x="26" y="272" width="0" height="26"><animate attributeName="width" values="0;180" dur="0.35s" begin="5.3s" fill="freeze"/></rect></clipPath>
+    <g clip-path="url(#c8)">
+      <text x="28" y="293" class="prompt">outdated@mac ~ %</text>
+    </g>
+    <rect class="cursor" x="184" y="279" width="10" height="17" rx="1" fill="#7dffb2"/>
+  </g>
+  <rect x="1" y="1" width="998" height="320" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1.5"/>
+</svg>

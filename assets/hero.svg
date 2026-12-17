@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="OutDated Dev — building alternatives for outdated macOS systems">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080a0d"/>
+      <stop offset="0.55" stop-color="#0f1318"/>
+      <stop offset="1" stop-color="#1b140b"/>
+    </linearGradient>
+    <radialGradient id="glowAmber" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff9d3c" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#ff9d3c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7dffb2" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#7dffb2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="screenGlow" cx="0.5" cy="0.45" r="0.65">
+      <stop offset="0" stop-color="#1d4a31"/>
+      <stop offset="1" stop-color="#06100a"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffd28a"/>
+      <stop offset="0.45" stop-color="#ff9d3c"/>
+      <stop offset="0.8" stop-color="#ffcf8f"/>
+      <stop offset="1" stop-color="#7dffb2"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#2f9e63"/>
+      <stop offset="0.55" stop-color="#7dffb2"/>
+      <stop offset="1" stop-color="#ffb454"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7dffb2"/>
+      <stop offset="1" stop-color="#ff9d3c"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#ffffff" fill-opacity="0.018"/>
+    </pattern>
+    <filter id="titleGlow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="heroClip">
+      <rect width="1200" height="320" rx="24"/>
+    </clipPath>
+    <clipPath id="nameClip">
+      <text x="438" y="150" font-family="ui-monospace, 'SF Mono', Menlo, 'Courier New', monospace" font-size="86" font-weight="900" letter-spacing="-2">OutDated Dev</text>
+    </clipPath>
+    <style>
+      .eq { fill: url(#barGrad); transform-box: fill-box; transform-origin: bottom; animation: eq 1.1s ease-in-out infinite; }
+      .eq2 { animation-duration: 0.85s; }
+      .eq3 { animation-duration: 1.35s; }
+      .eq4 { animation-duration: 0.95s; }
+      .wave { fill: url(#waveGrad); transform-box: fill-box; transform-origin: bottom; animation: wave 1.5s ease-in-out infinite; }
+      .note { font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-weight: 700; animation: float 3.4s ease-in-out infinite; }
+      .led { animation: pulse 1.4s ease-in-out infinite; }
+      .sheen { animation: shimmer 4.2s ease-in-out infinite; }
+      .sweep { animation: sweep 7s linear infinite; }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      .flicker { animation: flicker 5s ease-in-out infinite; }
+      @keyframes eq {
+        0%, 100% { transform: scaleY(0.28); }
+        35% { transform: scaleY(1); }
+        65% { transform: scaleY(0.55); }
+      }
+      @keyframes wave {
+        0%, 100% { transform: scaleY(0.3); }
+        50% { transform: scaleY(1); }
+      }
+      @keyframes float {
+        0%, 100% { transform: translate(0, 0) rotate(-4deg); opacity: 0; }
+        15% { opacity: 0.95; }
+        80% { opacity: 0.9; }
+        100% { transform: translate(18px, -46px) rotate(10deg); opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 1; }
+      }
+      @keyframes shimmer {
+        0% { transform: translateX(-240px); }
+        55%, 100% { transform: translateX(760px); }
+      }
+      @keyframes sweep {
+        0% { transform: translateY(-120px); }
+        100% { transform: translateY(420px); }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes flicker {
+        0%, 100% { opacity: 1; }
+        47% { opacity: 1; }
+        48% { opacity: 0.82; }
+        49% { opacity: 1; }
+        71% { opacity: 0.9; }
+        72% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <!-- base -->
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <ellipse cx="250" cy="175" rx="330" ry="250" fill="url(#glowAmber)"/>
+    <ellipse cx="1010" cy="130" rx="330" ry="260" fill="url(#glowGreen)"/>
+    <rect width="1200" height="320" fill="url(#scan)"/>
+    <!-- neutralise rounded corners -->
+    <rect x="1" y="1" width="1198" height="318" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.5"/>
+
+    <!-- sweeping scan highlight -->
+    <g class="sweep">
+      <rect x="-40" y="-40" width="1280" height="80" fill="#ffffff" opacity="0.025"/>
+    </g>
+
+    <!-- retro mac -->
+    <g class="flicker">
+      <ellipse cx="248" cy="286" rx="132" ry="12" fill="#000000" opacity="0.55"/>
+      <!-- feet -->
+      <rect x="152" y="270" width="34" height="13" rx="4" fill="#a89c86"/>
+      <rect x="310" y="270" width="34" height="13" rx="4" fill="#a89c86"/>
+      <!-- body -->
+      <rect x="132" y="46" width="232" height="230" rx="18" fill="#e2d7c3" stroke="#9c907a" stroke-width="3"/>
+      <rect x="140" y="54" width="216" height="212" rx="13" fill="#ece2cf"/>
+      <!-- screen bezel -->
+      <rect x="155" y="72" width="186" height="138" rx="10" fill="#0a1410" stroke="#b3a68d" stroke-width="3"/>
+      <rect x="163" y="80" width="170" height="122" rx="5" fill="url(#screenGlow)"/>
+      <!-- tiny screen header -->
+      <text x="171" y="98" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1.5" fill="#7dffb2" opacity="0.85">NOW PLAYING</text>
+      <text x="171" y="113" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#ffb454">Lite-Music</text>
+      <circle cx="322" cy="92" r="3" fill="#ff9d3c" class="led"/>
+      <!-- equalizer inside screen -->
+      <g>
+        <rect class="eq" x="171" y="134" width="9" height="46" rx="2"/>
+        <rect class="eq eq2" x="184" y="134" width="9" height="46" rx="2" style="animation-delay:-0.2s"/>
+        <rect class="eq eq3" x="197" y="134" width="9" height="46" rx="2" style="animation-delay:-0.45s"/>
+        <rect class="eq eq4" x="210" y="134" width="9" height="46" rx="2" style="animation-delay:-0.1s"/>
+        <rect class="eq" x="223" y="134" width="9" height="46" rx="2" style="animation-delay:-0.6s"/>
+        <rect class="eq eq2" x="236" y="134" width="9" height="46" rx="2" style="animation-delay:-0.35s"/>
+        <rect class="eq eq3" x="249" y="134" width="9" height="46" rx="2" style="animation-delay:-0.75s"/>
+        <rect class="eq eq4" x="262" y="134" width="9" height="46" rx="2" style="animation-delay:-0.5s"/>
+        <rect class="eq" x="275" y="134" width="9" height="46" rx="2" style="animation-delay:-0.15s"/>
+        <rect class="eq eq2" x="288" y="134" width="9" height="46" rx="2" style="animation-delay:-0.65s"/>
+        <rect class="eq eq3" x="301" y="134" width="9" height="46" rx="2" style="animation-delay:-0.3s"/>
+        <rect class="eq eq4" x="314" y="134" width="9" height="46" rx="2" style="animation-delay:-0.05s"/>
+      </g>
+      <!-- baseline -->
+      <rect x="168" y="188" width="158" height="2" rx="1" fill="#7dffb2" opacity="0.35"/>
+      <!-- floppy slot + led -->
+      <rect x="170" y="230" width="104" height="10" rx="5" fill="#6f6656"/>
+      <rect x="174" y="233" width="96" height="4" rx="2" fill="#4d4639"/>
+      <circle cx="322" cy="235" r="4.5" fill="#7dffb2" class="led"/>
+      <!-- badge -->
+      <rect x="292" y="250" width="32" height="14" rx="4" fill="#b9ad97"/>
+      <rect x="297" y="255" width="22" height="4" rx="1.5" fill="#8d816c"/>
+      <!-- apple-ish pip -->
+      <rect x="232" y="252" width="18" height="12" rx="3" fill="#c7bba4"/>
+    </g>
+
+    <!-- floating music notes -->
+    <text class="note" x="366" y="108" font-size="26" fill="#ffb454" style="animation-delay:0s">♪</text>
+    <text class="note" x="392" y="76" font-size="30" fill="#7dffb2" style="animation-delay:-1.1s">♫</text>
+    <text class="note" x="416" y="122" font-size="22" fill="#ffd28a" style="animation-delay:-2.2s">♪</text>
+    <text class="note" x="344" y="70" font-size="20" fill="#7dffb2" style="animation-delay:-1.7s">♩</text>
+
+    <!-- eyebrow -->
+    <rect x="438" y="52" width="266" height="30" rx="15" fill="#7dffb2" fill-opacity="0.08" stroke="#7dffb2" stroke-opacity="0.35"/>
+    <circle cx="458" cy="67" r="4" fill="#7dffb2" class="led"/>
+    <text x="472" y="72" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.2" fill="#9dffc6">ALTERNATIVES FOR OLD MACS</text>
+
+    <!-- name -->
+    <text x="438" y="150" font-family="ui-monospace, 'SF Mono', Menlo, 'Courier New', monospace" font-size="86" font-weight="900" letter-spacing="-2" fill="#ff9d3c" opacity="0.55" filter="url(#titleGlow)">OutDated Dev</text>
+    <text x="438" y="150" font-family="ui-monospace, 'SF Mono', Menlo, 'Courier New', monospace" font-size="86" font-weight="900" letter-spacing="-2" fill="url(#titleGrad)">OutDated Dev</text>
+    <g clip-path="url(#nameClip)">
+      <rect class="sheen" x="438" y="78" width="120" height="86" fill="url(#sheen)"/>
+    </g>
+
+    <!-- tagline -->
+    <text x="440" y="196" font-family="ui-monospace, 'SF Mono', Menlo, 'Courier New', monospace" font-size="23" font-weight="500" fill="#c9d1d9">I build alternatives for outdated macOS systems.</text>
+    <rect class="cursor" x="1104" y="176" width="12" height="23" fill="#7dffb2" opacity="0.9"/>
+
+    <!-- tech pills -->
+    <g font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="14" font-weight="700" letter-spacing="1">
+      <rect x="440" y="244" width="46" height="32" rx="16" fill="#ffffff" fill-opacity="0.05" stroke="#ff9d3c" stroke-opacity="0.5"/>
+      <text x="463" y="265" text-anchor="middle" fill="#ffcf8f">C</text>
+
+      <rect x="498" y="244" width="78" height="32" rx="16" fill="#ffffff" fill-opacity="0.05" stroke="#ff9d3c" stroke-opacity="0.5"/>
+      <text x="537" y="265" text-anchor="middle" fill="#ffcf8f">RUST</text>
+
+      <rect x="588" y="244" width="92" height="32" rx="16" fill="#ffffff" fill-opacity="0.05" stroke="#7dffb2" stroke-opacity="0.45"/>
+      <text x="634" y="265" text-anchor="middle" fill="#9dffc6">MACOS</text>
+
+      <rect x="692" y="244" width="152" height="32" rx="16" fill="#ffffff" fill-opacity="0.05" stroke="#7dffb2" stroke-opacity="0.45"/>
+      <text x="768" y="265" text-anchor="middle" fill="#9dffc6">NO ELECTRON</text>
+    </g>
+
+    <!-- bottom-right audio waveform -->
+    <g opacity="0.9">
+      <rect class="wave" x="890" y="256" width="5" height="26" rx="2.5"/>
+      <rect class="wave" x="901" y="256" width="5" height="26" rx="2.5" style="animation-delay:-0.15s"/>
+      <rect class="wave" x="912" y="256" width="5" height="26" rx="2.5" style="animation-delay:-0.3s"/>
+      <rect class="wave" x="923" y="256" width="5" height="26" rx="2.5" style="animation-delay:-0.45s"/>
+      <rect class="wave" x="934" y="256" width="5" height="26" rx="2.5" style="animation-delay:-0.6s"/>
+      <rect class="wave" x="945" y="256" width="5" height="26" rx="2.5" style="animation-delay:-0.75s"/>
+      <rect class="wave" x="956" y="256" width="5" height="26" rx="2.5" style="animation-delay:-0.2s"/>
+      <rect class="wave" x="967" y="256" width="5" height="26" rx="2.5" style="animation-delay:-0.35s"/>
+      <rect class="wave" x="978" y="256" width="5" height="26" rx="2.5" style="animation-delay:-0.5s"/>
+      <rect class="wave" x="989" y="256" width="5" height="26" rx="2.5" style="animation-delay:-0.65s"/>
+      <rect class="wave" x="1000" y="256" width="5" height="26" rx="2.5" style="animation-delay:-0.8s"/>
+      <rect class="wave" x="1011" y="256" width="5" height="26" rx="2.5" style="animation-delay:-0.25s"/>
+      <rect class="wave" x="1022" y="256" width="5" height="26" rx="2.5" style="animation-delay:-0.4s"/>
+      <rect class="wave" x="1033" y="256" width="5" height="26" rx="2.5" style="animation-delay:-0.55s"/>
+      <rect class="wave" x="1044" y="256" width="5" height="26" rx="2.5" style="animation-delay:-0.7s"/>
+      <rect class="wave" x="1055" y="256" width="5" height="26" rx="2.5" style="animation-delay:-0.85s"/>
+      <rect class="wave" x="1066" y="256" width="5" height="26" rx="2.5" style="animation-delay:-0.3s"/>
+      <rect class="wave" x="1077" y="256" width="5" height="26" rx="2.5" style="animation-delay:-0.45s"/>
+      <rect class="wave" x="1088" y="256" width="5" height="26" rx="2.5" style="animation-delay:-0.6s"/>
+      <rect class="wave" x="1099" y="256" width="5" height="26" rx="2.5" style="animation-delay:-0.75s"/>
+      <rect class="wave" x="1110" y="256" width="5" height="26" rx="2.5" style="animation-delay:-0.2s"/>
+      <rect class="wave" x="1121" y="256" width="5" height="26" rx="2.5" style="animation-delay:-0.35s"/>
+      <rect class="wave" x="1132" y="256" width="5" height="26" rx="2.5" style="animation-delay:-0.5s"/>
+      <rect class="wave" x="1143" y="256" width="5" height="26" rx="2.5" style="animation-delay:-0.65s"/>
+    </g>
+  </g>
+</svg>

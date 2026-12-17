@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/out-dated/out-dated/main/assets/hero.svg" alt="OutDated Dev — I build alternatives for outdated macOS systems" width="100%"/>
+  <img src="https://raw.githubusercontent.com/out-dated/out-dated/main/assets/hero.svg" alt="OutDated Dev — fast, tiny, native software" width="100%"/>
 </div>
 
 <div align="center">
   <a href="https://github.com/out-dated"><img src="https://komarev.com/ghpvc/?username=out-dated&label=Profile%20views&color=ff9d3c&style=flat-square&labelColor=0a0c0f" alt="Profile views"/></a>
   <img src="https://img.shields.io/badge/STATUS-BUILDING-7dffb2?style=flat-square&labelColor=0a0c0f" alt="Status: building"/>
-  <img src="https://img.shields.io/badge/FOCUS-OUTDATED%20MACOS-ff9d3c?style=flat-square&labelColor=0a0c0f" alt="Focus: outdated macOS"/>
+  <img src="https://img.shields.io/badge/FOCUS-NATIVE%20SOFTWARE-ff9d3c?style=flat-square&labelColor=0a0c0f" alt="Focus: native software"/>
   <img src="https://img.shields.io/badge/PHILOSOPHY-NO%20ELECTRON-e6edf3?style=flat-square&labelColor=0a0c0f" alt="Philosophy: no Electron"/>
 </div>
 
@@ -13,7 +13,7 @@
 
 <div align="center">
   <a href="https://github.com/out-dated">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=900&color=FF9D3C&center=true&vCenter=true&width=760&lines=Building+alternatives+for+outdated+macOS+systems.;Lite-Music+%E2%80%94+tiny%2C+fast%2C+native.;Pure+C+%2B+Rust.+No+Electron.+No+bloat.;Old+Macs+deserve+new+software." alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=900&color=FF9D3C&center=true&vCenter=true&width=760&lines=Building+fast%2C+tiny%2C+native+software.;Lite-Music+%E2%80%94+small%2C+fast%2C+native.;Pure+C+%2B+Rust.+No+Electron.+No+bloat.;Low-level+by+choice.+Fast+by+default." alt="Typing SVG"/>
   </a>
 </div>
 
@@ -29,10 +29,10 @@
 
 <div align="center">
 
-**OutDated Dev** — indie developer building lean, native software for Macs the modern web has left behind.
+**OutDated Dev** — indie developer building fast, tiny, native software.
 
-I like small binaries, old hardware, instant launch times and tools that just work.
-No Electron, no Tauri, no telemetry — just fast software that still runs on the machines you already own.
+I like small binaries, low-level code, instant launch times and tools that just work.
+No Electron, no Tauri, no telemetry — just lean software written close to the metal.
 
 </div>
 

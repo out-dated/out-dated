@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="OutDated Dev — building alternatives for outdated macOS systems">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="OutDated Dev — fast, tiny, native software">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#080a0d"/>
@@ -183,9 +183,9 @@
     <text class="note" x="344" y="70" font-size="20" fill="#7dffb2" style="animation-delay:-1.7s">♩</text>
 
     <!-- eyebrow -->
-    <rect x="438" y="52" width="266" height="30" rx="15" fill="#7dffb2" fill-opacity="0.08" stroke="#7dffb2" stroke-opacity="0.35"/>
+    <rect x="438" y="52" width="284" height="30" rx="15" fill="#7dffb2" fill-opacity="0.08" stroke="#7dffb2" stroke-opacity="0.35"/>
     <circle cx="458" cy="67" r="4" fill="#7dffb2" class="led"/>
-    <text x="472" y="72" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.2" fill="#9dffc6">ALTERNATIVES FOR OLD MACS</text>
+    <text x="472" y="72" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.2" fill="#9dffc6">NATIVE SOFTWARE · C + RUST</text>
 
     <!-- name -->
     <text x="438" y="150" font-family="ui-monospace, 'SF Mono', Menlo, 'Courier New', monospace" font-size="86" font-weight="900" letter-spacing="-2" fill="#ff9d3c" opacity="0.55" filter="url(#titleGlow)">OutDated Dev</text>
@@ -195,8 +195,8 @@
     </g>
 
     <!-- tagline -->
-    <text x="440" y="196" font-family="ui-monospace, 'SF Mono', Menlo, 'Courier New', monospace" font-size="23" font-weight="500" fill="#c9d1d9">I build alternatives for outdated macOS systems.</text>
-    <rect class="cursor" x="1104" y="176" width="12" height="23" fill="#7dffb2" opacity="0.9"/>
+    <text x="440" y="196" font-family="ui-monospace, 'SF Mono', Menlo, 'Courier New', monospace" font-size="23" font-weight="500" fill="#c9d1d9">I build fast, tiny, native software.</text>
+    <rect class="cursor" x="934" y="176" width="12" height="23" fill="#7dffb2" opacity="0.9"/>
 
     <!-- tech pills -->
     <g font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="14" font-weight="700" letter-spacing="1">

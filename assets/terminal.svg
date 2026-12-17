@@ -56,9 +56,9 @@
     </g>
 
     <!-- line 1: output -->
-    <clipPath id="c1"><rect x="26" y="80" width="0" height="26"><animate attributeName="width" values="0;600" dur="0.95s" begin="1.2s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c1"><rect x="26" y="80" width="0" height="26"><animate attributeName="width" values="0;500" dur="0.85s" begin="1.2s" fill="freeze"/></rect></clipPath>
     <g clip-path="url(#c1)">
-      <text x="28" y="101" class="out"><tspan class="hi">OutDated Dev</tspan><tspan> — I build alternatives for outdated macOS systems.</tspan></text>
+      <text x="28" y="101" class="out"><tspan class="hi">OutDated Dev</tspan><tspan> — I build fast, tiny, native software.</tspan></text>
     </g>
 
     <!-- line 3: ls -->
@@ -80,9 +80,9 @@
     </g>
 
     <!-- line 7: mission output -->
-    <clipPath id="c7"><rect x="26" y="244" width="0" height="26"><animate attributeName="width" values="0;340" dur="0.55s" begin="4.65s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c7"><rect x="26" y="244" width="0" height="26"><animate attributeName="width" values="0;380" dur="0.5s" begin="4.65s" fill="freeze"/></rect></clipPath>
     <g clip-path="url(#c7)">
-      <text x="28" y="265" class="out">Make old Macs feel new again.</text>
+      <text x="28" y="265" class="out">Ship tiny binaries that feel instant.</text>
     </g>
 
     <!-- line 8: final prompt + blinking cursor -->
